@@ -1395,7 +1395,6 @@ Christopher,Ready,Dighton Fire Department,300 Main Street,Dighton,MA,02715,,,508
 ,,Medfield Police Department,112 North St,Medfield,MA,02052,,,508-359-2315,No,2023-08-24T00:00:00Z,No,,42.191292,-71.3103
 ,,Norwood Police Department,137 Nahatan St,Norwood,MA,02062,,,781-440-5100,No,2017-05-02T00:00:00Z,No,,42.192152,-71.195059
 Michael,Cluster,New Buffalo Michigan Police Department,224 W. Buffalo,New Buffalo,MI,49117,,,269-469-1593,No,2011-12-02T00:00:00Z,No,Berrien,41.793076,-86.746735
-Susan,Wray,Edwardsburg Police Department,29296 US 12,Edwardsburg,MI,49112,,,269-663-8444,No,2010-12-23T00:00:00Z,No,Cass,41.797291,-86.088371
 Hector Llerena and,Jason Sylvester,Michigan State Police -White Pigeon,101- US 131 North,White Pigeon,MI,49099,,,269-483-7611,No,2007-09-05T00:00:00Z,No,St Joseph,41.80174,-85.662525
 Holly,Higgs,Michigan State Police- Niles Post,1600 Silverbrook Ave,Niles,MI,49120,,,269-845-6183,No,2020-03-18T00:00:00Z,No,Berrion/Cass,41.817314,-86.236446
 "Kevin Kosten,",Amber Walter-Babcock,Niles Police Department,1600 Silverbrook Ave,Niles,MI,49120,,,269-683-1313,No,2007-09-05T00:00:00Z,No,Berrien,41.817768,-86.236282
@@ -1438,8 +1437,8 @@ Jennifer,Shea,Ypsilanti Fire Department - Safe Kids Huron Valley,222 S Ford Blvd
 Jeff,Edwards,Calhoun County Office of the Sheriff,212  S. Grand St,Marshall,MI,49068,,,269-781-0880,No,2011-12-02T00:00:00Z,No,Calhoun,42.270819,-84.962775
 Andrew,Groeneveld,Marshall Police Department,323 W Michigan Ave,Marshall,MI,49068,,,269-781-2596,No,2007-09-05T00:00:00Z,No,Calhoun,42.271995,-84.963031
 "Daniell Robinson, Fidel Mireles,",Alex Wright,Kalamazoo Department of Public Safety Station 6,1414 Howard St,Kalamazoo,MI,49008,teffts@bronsonhg.org,,269-337-8360,No,2020-03-19T00:00:00Z,No,,42.274566,-85.604188
-Jamielah,Jenkins,State of Michigan GHS,322 Stockbridge Ave,Kalamazoo,MI,49001,,,269-337-5140,No,2011-12-02T00:00:00Z,No,Kalamazoo,42.277487,-85.578466
 Julie Urbanski and,Holly Barra,Kalamazoo Department of Human Services,322 E. Stockbridge,Kalamazoo,MI,49001,,,269-337-5034,No,2010-01-13T00:00:00Z,No,Kalamazoo,42.277487,-85.578466
+Jamielah,Jenkins,State of Michigan GHS,322 Stockbridge Ave,Kalamazoo,MI,49001,,,269-337-5140,No,2011-12-02T00:00:00Z,No,Kalamazoo,42.277487,-85.578466
 Pat,Gudlaugsson,Family and Children Services,1608 Lake Street,Kalamazoo,MI,49007,,,269-373-0248 x254,No,2011-12-02T00:00:00Z,No,Kalamazoo,42.280904,-85.560103
 ,,University of Michigan - C.S. Mott Children's Hospital,1500 E Medical Center Dr,Ann Arbor,MI,48109,,,734-763-2251,No,2017-10-24T00:00:00Z,No,Livingston,42.281365,-83.729173
 "Kelsie Neubauer,",Corey Richardson,Bronson Child Life Program,601 John Street,Kalamazoo,MI,49007,,,269-341-7742,No,2011-12-02T00:00:00Z,No,Kalamazoo,42.284855,-85.581845
@@ -1494,6 +1493,7 @@ Andrea,Williams,Howell Area Fire Department,1211 W. Grand River,Howell,MI,48843,
 Andra Bloomfield and,Liz Shadowens,LESA Early Childhood Programs,1425 West Grand River,Howell,MI,48843,,,517-540-6850,No,2010-01-11T00:00:00Z,No,Livinsgton,42.612576,-83.950556
 "Chad Sell, Christine Hur,",Brad Neff,Livingston County Sheriff Department,150 s Highlander Way,Howell,MI,48843,,,517-546-2440,No,2007-09-05T00:00:00Z,No,Livingston,42.613134,-83.953846
 Anita,Barksdale,St. Joseph Mercy Oakland - Level II Verified Trauma Center,44405 Woodward Ave,Pontiac,MI,48341,anita.barksdale@stjoeshealth.org,,248-758-7065,No,2020-03-20T00:00:00Z,No,,42.614483,-83.276446
+Larry,Duda,Macomb County Sheriff,43565 Elizabeth,Mount Clemens,MI,48043,,,586-469-7744,No,2007-09-05T00:00:00Z,No,Macomb,42.616348,-82.892166
 Scott,Miller,Collision Specialist Inc,1410 21st Ave NW,Austin,MN,55912,,,507-437-2837,No,2018-03-16T00:00:00Z,No,Mower,43.688527,-92.991869
 Kim,Lombard,Mayo Trauma Center,200 1st St SW,Rochester,MN,55902,,,507-255-5066,No,2018-03-22T00:00:00Z,No,Olmsted,44.022398,-92.467448
 Sheila,Denton,South Central Minnesota EMS,102 Industrial Dr,Eagle Lake,MN,56024,sheila.denton@scmnems.org,,507-236-8152,No,2020-06-29T00:00:00Z,No,,44.165439,-93.876225
@@ -2488,6 +2488,7 @@ Gregory,Chito,North Smithfield Police Department,575 Smithfield Rd,North Smithfi
 ,,Town of Hilton Head Fire and Rescue,10 Park Lane,Hilton Head Island,SC,29928,,,843-682-5141,No,2026-07-23T00:00:00Z,No,Beaufort,32.1634382,-80.7441981
 ,,Bluffton Township Fire District - Administrative Annex,178 May River Rd,Bluffton,SC,29910,,,(843) 757-2800,No,2026-06-18T00:00:00Z,No,,32.237945,-80.966905
 ,,Bluffton Township Fire District - Station 38,260 Raider Dr,Bluffton,SC,29910,,,843-757-2800,No,2023-09-20T00:00:00Z,No,,32.270557,-80.937319
+,,Hardeeville Fire Department,30 Martin Street,Hardeeville,SC,29927,,,843-784-3229,No,2026-11-18T00:00:00Z,No,,32.2849249,-81.0789798
 ,,Bluffton Township Fire District,357 Fording Island Rd,Bluffton,SC,29909,,,843-757-2800,No,2023-02-01T00:00:00Z,No,,32.291374,-80.900273
 ,,Beaufort/Port Royal Fire Station 3,1750 Paris Ave,Beaufort,SC,29935,,,843-525-7055,No,2026-07-23T00:00:00Z,No,,32.3836334,-80.6915826
 ,,Beaufort Fire Department Station 2,1120 Ribaut Rd,Beaufort,SC,29902,,,843-525-7055,No,2023-02-01T00:00:00Z,No,,32.408233,-80.686656
@@ -2576,12 +2577,11 @@ Gregory,Chito,North Smithfield Police Department,575 Smithfield Rd,North Smithfi
 ,,Carolina Health Centers,313 Main St,Greenwood,SC,29646,,,864-229-4446,No,2023-01-31T00:00:00Z,No,,34.190692,-82.159775
 ,,Greenwood County FIrst Steps,1402 C Highway 72 West,Greenwood,SC,29649,,,864-388-4102,No,2026-08-14T00:00:00Z,No,,34.1947434,-82.196179
 ,,Lee County EMS,130 Industrial Blvd.,Bishopville,SC,29010,,,803-229-0185,No,2024-09-09T00:00:00Z,No,,34.195394,-80.209956
+,,Florence County Fire,5610 E. Palmetto Street,Florence,SC,29506,,,843-669-4196,No,2026-11-18T00:00:00Z,No,,34.1955608,-79.6297063
 ,,Safe Kids Pee Dee/Coastal/McLeod Regional Medical Center,555 E Cheves St,Florence,SC,29506,,,843-777-5021,No,2023-01-31T00:00:00Z,No,,34.197138,-79.758224
 ,,Lugoff Fire Department,892 Highway 1 S,Lugoff,SC,29078,,,803-438-2553,No,2023-01-30T00:00:00Z,No,,34.227287,-80.678451
 ,,Camden Fire Department,1000 Lyttleton St,Camden,SC,29020,,,803-425-6042,No,2023-01-30T00:00:00Z,No,,34.244254,-80.601616
 ,,Camden Fire Department Station 2,2009 Liberty Hill Rd,Camden,SC,29020,,,803.425.6060,No,2022-02-14T00:00:00Z,No,,34.355352,-80.690137
-,,Hartsville Fire Department,111 S 7th St,Hartsville,SC,29550,,,843-383-3000,No,2023-01-31T00:00:00Z,No,,34.371887,-80.076641
-,,Fairfield County Sheriff's Office,250 N Walnut St.,Winnsboro,SC,29180,,,803-718-4080,No,2026-06-18T00:00:00Z,No,,34.3846764,-81.0841082
 April,Flemming,Family Resource Network,Pugsley Center 201,Brookings,SD,57007,,,1-800-354-8238,No,2017-08-07T00:00:00Z,No,,,
 Kristy,Breske,Sanford Clinic Webster,101 Peabody Drive,Webster,SD,57274,,,605-345-4141,No,2017-08-07T00:00:00Z,No,,42.546619,-83.212217
 Amy,Heisinger,Sanford Children's CHILD Services,1115 W 41st Street,Sioux Falls,SD,57105,,,605-312-8370,No,2017-08-07T00:00:00Z,No,,43.514825,-96.73904
