@@ -254,7 +254,7 @@ VehicleId,ModelYear,Make,Model,VehicleDescription,VehiclePicture,OverallRating,O
 6417,2012,FORD,FOCUS,2012 Ford Focus 5 DR FWD,,4,4,5,4,5,4,5,4,5,4,4,Not Rated,0.117,0,No Tip,5,Standard,No,No,3805,11,6,2012/FORD/FOCUS/2012 Ford Focus 5 DR FWD.png
 6418,2012,FORD,FUSION,2012 Ford Fusion 4 DR FWD,,4,3,4,3,4,5,3,5,3,4,4,Not Rated,0.105,0,No Tip,4,Standard,No,No,2628,6,5,2012/FORD/FUSION/2012 Ford Fusion 4 DR FWD.png
 6718,2012,FORD,FUSION,2012 Ford Fusion 4 DR AWD,,4,3,4,3,4,5,3,5,3,4,5,Not Rated,0.092,0,No Tip,4,Standard,No,No,2628,6,5,2012/FORD/FUSION/2012 Ford Fusion 4 DR AWD.png
-6419,2012,FORD,FUSION HYBRID,2012 Ford Fusion Hybrid 4 DR FWD,,4,3,3,4,4,5,3,5,3,4,4,Not Rated,0.105,0,No Tip,4,Standard,No,No,2558,6,5,2012/FORD/FUSION HYBRID/2012 Ford Fusion Hybrid 4 DR FWD.png
+6419,2012,FORD,FUSION HYBRID,2012 Ford Fusion Hybrid 4 DR FWD,,4,3,3,4,4,5,3,5,3,4,4,Not Rated,0.105,0,No Tip,4,Standard,No,No,2558,5,5,2012/FORD/FUSION HYBRID/2012 Ford Fusion Hybrid 4 DR FWD.png
 6424,2012,FORD,MUSTANG,2012 Ford Mustang 2 DR RWD,,4,4,4,5,4,5,3,5,3,4,5,Not Rated,0.087,0,No Tip,4,Standard,No,No,470,7,1,2012/FORD/MUSTANG/2012 Ford Mustang 2 DR RWD.png
 6425,2012,FORD,MUSTANG,2012 Ford Mustang C RWD,,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,5,Not Rated,0.087,0,No Tip,Not Rated,Standard,No,No,470,7,1,2012/FORD/MUSTANG/2012 Ford Mustang C RWD.png
 6428,2012,FORD,TAURUS,2012 Ford Taurus 4 DR FWD,,4,4,5,4,5,5,5,5,5,5,4,Not Rated,0.113,0,No Tip,5,Standard,No,No,79,5,0,2012/FORD/TAURUS/2012 Ford Taurus 4 DR FWD.png
@@ -449,7 +449,7 @@ VehicleId,ModelYear,Make,Model,VehicleDescription,VehiclePicture,OverallRating,O
 6427,2012,LINCOLN,MKX,2012 Lincoln MKX SUV AWD,,4,3,3,3,5,5,5,5,5,5,4,Not Rated,0.14,0,No Tip,5,Standard,Optional,No,84,1,0,2012/LINCOLN/MKX/2012 Lincoln MKX SUV AWD.png
 6420,2012,LINCOLN,MKZ,2012 Lincoln MKZ 4 DR FWD,,4,3,4,3,4,5,3,5,3,4,4,Not Rated,0.105,0,No Tip,4,Standard,No,No,146,6,2,2012/LINCOLN/MKZ/2012 Lincoln MKZ 4 DR FWD.png
 6719,2012,LINCOLN,MKZ,2012 Lincoln MKZ 4 DR AWD,,4,3,4,3,4,5,3,5,3,4,5,Not Rated,0.092,0,No Tip,4,Standard,No,No,146,6,2,2012/LINCOLN/MKZ/2012 Lincoln MKZ 4 DR AWD.png
-6421,2012,LINCOLN,MKZ HEV,2012 Lincoln MKZ Hev 4 DR FWD,,4,3,3,4,4,5,3,5,3,4,4,Not Rated,0.105,0,No Tip,4,Standard,No,No,204,6,3,2012/LINCOLN/MKZ HEV/2012 Lincoln MKZ Hev 4 DR FWD.png
+6421,2012,LINCOLN,MKZ HEV,2012 Lincoln MKZ Hev 4 DR FWD,,4,3,3,4,4,5,3,5,3,4,4,Not Rated,0.105,0,No Tip,4,Standard,No,No,204,5,3,2012/LINCOLN/MKZ HEV/2012 Lincoln MKZ Hev 4 DR FWD.png
 6403,2012,LINCOLN,NAVIGATOR,2012 Lincoln Navigator SUV 4x2,,4,4,3,4,5,5,5,5,5,5,3,Not Rated,0.212,0,No Tip,2,Standard,No,No,12,3,1,2012/LINCOLN/NAVIGATOR/2012 Lincoln Navigator SUV 4x2.png
 6707,2012,LINCOLN,NAVIGATOR,2012 Lincoln Navigator SUV 4x4,,4,4,3,4,5,5,5,5,5,5,4,Not Rated,0.198,0,No Tip,2,Standard,No,No,12,3,1,2012/LINCOLN/NAVIGATOR/2012 Lincoln Navigator SUV 4x4.png
 6722,2012,LINCOLN,NAVIGATOR,2012 Lincoln Navigator EXTENDED SUV 4x2,,4,4,3,4,5,5,5,5,5,5,3,Not Rated,0.212,0,No Tip,2,Standard,No,No,12,3,1,2012/LINCOLN/NAVIGATOR/2012 Lincoln Navigator EXTENDED SUV 4x2.png
@@ -598,12 +598,12 @@ VehicleId,ModelYear,Make,Model,VehicleDescription,VehiclePicture,OverallRating,O
 6221,2012,PORSCHE,PANAMERA S HYBRID,2012 Porsche Panamera S Hybrid 5 HB AWD,,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,0,0, ,Not Rated,Standard,No,No,0,2,1,2012/PORSCHE/PANAMERA S HYBRID/2012 Porsche Panamera S Hybrid 5 HB AWD.png
 6225,2012,PORSCHE,PANAMERA TURBO,2012 Porsche Panamera Turbo 5 HB AWD,,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,0,0, ,Not Rated,Standard,No,No,2,4,0,2012/PORSCHE/PANAMERA TURBO/2012 Porsche Panamera Turbo 5 HB AWD.png
 6226,2012,PORSCHE,PANAMERA TURBO S,2012 Porsche Panamera Turbo S 5 HB AWD,,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,0,0, ,Not Rated,Standard,No,No,1,3,0,2012/PORSCHE/PANAMERA TURBO S/2012 Porsche Panamera Turbo S 5 HB AWD.png
-6327,2012,RAM,1500,2012 Ram 1500 Regular PU/RC 2WD,,3,4,4,4,3,5,Not Rated,3,Not Rated,5,4,Not Rated,0.198,0,No Tip,1,Standard,No,No,700,7,2,2012/RAM/1500/2012 Ram 1500 Regular PU_RC 2WD.png
-6592,2012,RAM,1500,2012 Ram 1500 Regular PU/RC 4WD,,3,4,4,4,3,5,Not Rated,3,Not Rated,5,3,Not Rated,0.219,0,No Tip,1,Standard,No,No,700,7,2,2012/RAM/1500/2012 Ram 1500 Regular PU_RC 4WD.png
-6328,2012,RAM,1500 CREW,2012 Ram 1500 Crew PU/CC 2WD,,4,4,4,4,5,5,5,3,5,5,4,Not Rated,0.198,0,No Tip,1,Standard,No,No,700,7,2,2012/RAM/1500 CREW/2012 Ram 1500 Crew PU_CC 2WD.png
-6593,2012,RAM,1500 CREW,2012 Ram 1500 Crew PU/CC 4WD,,4,4,4,4,5,5,5,3,5,5,3,Not Rated,0.219,0,No Tip,1,Standard,No,No,700,7,2,2012/RAM/1500 CREW/2012 Ram 1500 Crew PU_CC 4WD.png
-6329,2012,RAM,1500 QUAD,2012 Ram 1500 Quad PU/EC 2WD,,4,4,4,4,5,5,5,3,5,5,4,Not Rated,0.198,0,No Tip,1,Standard,No,No,700,7,2,2012/RAM/1500 QUAD/2012 Ram 1500 Quad PU_EC 2WD.png
-6594,2012,RAM,1500 QUAD,2012 Ram 1500 Quad PU/EC 4WD,,4,4,4,4,5,5,5,3,5,5,3,Not Rated,0.219,0,No Tip,1,Standard,No,No,700,7,2,2012/RAM/1500 QUAD/2012 Ram 1500 Quad PU_EC 4WD.png
+6327,2012,RAM,1500,2012 Ram 1500 Regular PU/RC 2WD,,3,4,4,4,3,5,Not Rated,3,Not Rated,5,4,Not Rated,0.198,0,No Tip,1,Standard,No,No,701,7,2,2012/RAM/1500/2012 Ram 1500 Regular PU_RC 2WD.png
+6592,2012,RAM,1500,2012 Ram 1500 Regular PU/RC 4WD,,3,4,4,4,3,5,Not Rated,3,Not Rated,5,3,Not Rated,0.219,0,No Tip,1,Standard,No,No,701,7,2,2012/RAM/1500/2012 Ram 1500 Regular PU_RC 4WD.png
+6328,2012,RAM,1500 CREW,2012 Ram 1500 Crew PU/CC 2WD,,4,4,4,4,5,5,5,3,5,5,4,Not Rated,0.198,0,No Tip,1,Standard,No,No,701,7,2,2012/RAM/1500 CREW/2012 Ram 1500 Crew PU_CC 2WD.png
+6593,2012,RAM,1500 CREW,2012 Ram 1500 Crew PU/CC 4WD,,4,4,4,4,5,5,5,3,5,5,3,Not Rated,0.219,0,No Tip,1,Standard,No,No,701,7,2,2012/RAM/1500 CREW/2012 Ram 1500 Crew PU_CC 4WD.png
+6329,2012,RAM,1500 QUAD,2012 Ram 1500 Quad PU/EC 2WD,,4,4,4,4,5,5,5,3,5,5,4,Not Rated,0.198,0,No Tip,1,Standard,No,No,701,7,2,2012/RAM/1500 QUAD/2012 Ram 1500 Quad PU_EC 2WD.png
+6594,2012,RAM,1500 QUAD,2012 Ram 1500 Quad PU/EC 4WD,,4,4,4,4,5,5,5,3,5,5,3,Not Rated,0.219,0,No Tip,1,Standard,No,No,701,7,2,2012/RAM/1500 QUAD/2012 Ram 1500 Quad PU_EC 4WD.png
 6330,2012,RAM,2500,2012 Ram 2500 Regular PU/RC 2WD,,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,4,Not Rated,0.155,0,No Tip,Not Rated,Standard,No,No,284,5,3,2012/RAM/2500/2012 Ram 2500 Regular PU_RC 2WD.png
 6331,2012,RAM,2500,2012 Ram 2500 Crew PU/CC 2WD,,3,2,2,3,5,5,5,4,5,5,4,Not Rated,0.155,0,No Tip,2,Standard,No,No,284,5,3,2012/RAM/2500/2012 Ram 2500 Crew PU_CC 2WD.png
 6332,2012,RAM,2500,2012 Ram 2500 Mega PU/EC 2WD,,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,Not Rated,4,Not Rated,0.155,0,No Tip,Not Rated,Standard,No,No,284,5,3,2012/RAM/2500/2012 Ram 2500 Mega PU_EC 2WD.png
